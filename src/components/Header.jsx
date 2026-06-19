@@ -31,10 +31,16 @@ export function Header() {
         Post
         </NavLink>
         <NavLink
-        to="/image-slider"
-        className={({ isActive }) => isActive ? "text-blue-400 font-bold" : "text-white"}
+          to="/image-slider"
+          className={({ isActive }) => isActive ? "text-blue-400 font-bold" : "text-white"}
         >
         Image Slider
+        </NavLink>
+        <NavLink
+          to="/pagination"
+          className={({ isActive }) => isActive ? "text-blue-400 font-bold" : "text-white"}
+        >
+        Pagination
         </NavLink>
       </nav>
     </header>

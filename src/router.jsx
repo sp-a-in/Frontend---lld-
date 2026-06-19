@@ -5,6 +5,7 @@ import { SettingsPage } from './pages/SettingsPage';
 import { RandomPage } from './pages/RandomPage';
 import { DetailedPostPage } from './pages/DetailedPostPage';
 import { ImageSlider } from './components/ImageSlider';
+import { PaginationPage } from './pages/PaginationPage';
 
 export const router = createBrowserRouter([
   {
@@ -30,6 +31,10 @@ export const router = createBrowserRouter([
       {
         path: "/image-slider",
         element: <ImageSlider />
+      },
+      {
+        path: "/pagination",
+        element: <PaginationPage />
       }
     ]
   }
